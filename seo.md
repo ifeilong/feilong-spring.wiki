@@ -19,7 +19,7 @@ SEO是指通过对网站内部调整优化及站外优化，使网站满足搜�
 
 首先准备一个配置文件 
 
-`seo.properties`
+### `seo.properties`
 
 内容如下:
 
@@ -66,7 +66,7 @@ seo.defaultSeoDescription=ESPRIT 官方购物网站
 
 ```
 
-其次,配置 spring 拦截器
+### 其次,配置 spring 拦截器
 
 
 ```XML
@@ -120,7 +120,8 @@ seo.defaultSeoDescription=ESPRIT 官方购物网站
 ```
 
 
-jsp模板 使用
+### jsp模板 使用
+
 
 
 ```html
