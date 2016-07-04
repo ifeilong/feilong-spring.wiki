@@ -1,6 +1,6 @@
 > 网站怎么配置seo的(`title`,`keywords`,`description`)功能?
 
-# 1.seo背景
+# 1.seo 简介
 
 `SEO` 是由英文`Search Engine Optimization`缩写而来， 中文意译为 `搜索引擎优化`。
 
@@ -11,9 +11,9 @@
 
 名称 | 作用
 :---- 	| :---------
-`title`  | 元素可定义文档的标题。<br>浏览器通常把它放置在浏览器窗口的标题栏或状态栏上。<br>收藏夹或书签列表时
-`keywords`  | 为文档定义了一组关键字。某些搜索引擎在遇到这些关键字时，会用这些关键字对文档进行分类
-`description`  | 提供的网页简短描述 通常是为搜索引擎描述网页使用的；<br>网页简短描述不能太长，应该保持在140-200个字符或者100个左右的汉字；<br>不要给网页定义与网页描述内容无关的简短描述；
+title  | 可定义文档的标题。<br>浏览器把它放置在浏览器的标题栏或状态栏上。<br>收藏夹或书签列表
+keywords  | 为文档定义了一组关键字。<br>某些搜索引擎在遇到这些关键字时，会用这些关键字对文档进行分类
+description  | 提供的网页简短描述,通常是为搜索引擎描述网页使用的；<br>不能太长，应该保持在140-200个字符或者100个左右的汉字；<br>不要定义与网页内容无关的简短描述；
 
 # 2.简单配置
 
@@ -419,7 +419,10 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 # 6.参考
 
 
-[SEO](http://baike.baidu.com/view/1047.htm) 
+- [SEO](http://baike.baidu.com/view/1047.htm) 
+- https://moz.com/learn/seo/meta-description
+- https://moz.com/beginners-guide-to-seo
+- https://moz.com/blog/10-illustrations-on-search-engines-valuation-of-links
 
 
 
