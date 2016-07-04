@@ -95,7 +95,7 @@ SEO是指通过对网站内部调整优化及站外优化，使网站满足搜�
 				<mvc:mapping path="/**" />
 				<mvc:exclude-mapping path="/**/*.json" />
 	
-				<bean class="com.feilong.spring.web.servlet.interceptor.seo.SeoInterceptor">
+				<bean class="com.feilong.spring.web.servlet.interceptor.seo.StandardSeoInterceptor">
 					<!-- seoViewCommand在 作用域里面的名称,默认是 seoViewCommand,不建议修改 -->
 					<!-- <property name="seoViewCommandRequestAttributeName" value="seoViewCommand" /> -->
 	
@@ -209,6 +209,7 @@ PS:不care 作用域属性名字,会自动提取类型
 			<bean class="com.feilong.spring.web.servlet.interceptor.seo.StandardSeoInterceptor">
 				<!-- seoViewCommand在 作用域里面的名称,默认是 seoViewCommand,不建议修改 -->
 				<property name="seoViewCommandRequestAttributeName" value="seoViewCommand" />
+
 				<property name="keyNameSeoTitle" value="seo.defaultSeoTitle" />
 				<property name="keyNameSeoKeywords" value="seo.defaultSeoKeywords" />
 				<property name="keyNameSeoDescription" value="seo.defaultSeoDescription" />
@@ -221,7 +222,36 @@ PS:不care 作用域属性名字,会自动提取类型
 
 ```
 
-这里使用  `keyNameSeoTitle` , `keyNameSeoKeywords` ,  `keyNameSeoDescription` 可以获取 i18n 配置文件里面的值
+这里使用
+
+```xml
+
+	<property name="keyNameSeoTitle" value="seo.defaultSeoTitle" />
+	<property name="keyNameSeoKeywords" value="seo.defaultSeoKeywords" />
+	<property name="keyNameSeoDescription" value="seo.defaultSeoDescription" />
+
+```
+
+来替代 
+
+```XML
+
+	<property name="defaultSeoViewCommand">
+		<bean class="com.feilong.spring.web.servlet.interceptor.seo.DefaultSeoViewCommand">
+			<!-- 默认的 SeoTitle -->
+			<property name="seoTitle" value="#{p_seo['seo.defaultSeoTitle']}" />
+
+			<!-- 默认的 SeoKeywords -->
+			<property name="seoKeywords" value="#{p_seo['seo.defaultSeoKeywords']}" />
+
+			<!-- 默认的 SeoDescription -->
+			<property name="seoDescription" value="#{p_seo['seo.defaultSeoDescription']}" />
+		</bean>
+	</property>
+
+```
+
+`keyNameSeoTitle` , `keyNameSeoKeywords` ,  `keyNameSeoDescription` 三个属性可以获取 i18n 配置文件里面的值
 
 
 此时 i18n 配置信息如下
