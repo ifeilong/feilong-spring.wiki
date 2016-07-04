@@ -423,6 +423,7 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 - https://moz.com/learn/seo/meta-description
 - https://moz.com/beginners-guide-to-seo
 - https://moz.com/blog/10-illustrations-on-search-engines-valuation-of-links
+- http://www.wordstream.com/meta-tags
 
 
 
