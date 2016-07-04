@@ -5,9 +5,16 @@ Seo
 
 # 1.seo背景
 
-SEO是由英文Search Engine Optimization缩写而来， 中文意译为“搜索引擎优化”。
+SEO是由英文`Search Engine Optimization`缩写而来， 中文意译为 `搜索引擎优化`。
 
 SEO是指通过对网站内部调整优化及站外优化，使网站满足搜索引擎收录排名需求，在搜索引擎中提高关键词排名，从而把精准用户带到网站，获得免费流量，产生直接销售或品牌推广。
+
+名称 | 作用
+:---- 	| :---------
+title  | 元素可定义文档的标题。<br>浏览器通常把它放置在浏览器窗口的标题栏或状态栏上。<br>收藏夹或书签列表时
+keywords  | 为文档定义了一组关键字。某些搜索引擎在遇到这些关键字时，会用这些关键字对文档进行分类
+description  | 提供的网页简短描述 通常是为搜索引擎描述网页使用的；<br>网页简短描述不能太长，应该保持在140-200个字符或者100个左右的汉字；<br>不要给网页定义与网页描述内容无关的简短描述；
+
 
 
 # 2.简单配置
@@ -410,6 +417,12 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 `keyNameSeoTitle` ,  `keyNameSeoKeywords`, `keyNameSeoDescription` 
 
 这种读取国际化资源文件的方式 优先级 高于 `defaultSeoViewCommand`
+
+# 6.参考
+
+
+[SEO](http://baike.baidu.com/view/1047.htm) 
+
 
 
 
