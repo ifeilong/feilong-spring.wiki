@@ -8,7 +8,6 @@
 
 其中,有一项  `META标签优化` 比较重要 
 
-
 名称 | 作用
 :---- 	| :---------
 title  | 可定义文档的标题。<br>浏览器把它放置在浏览器的标题栏或状态栏上。<br>收藏夹或书签列表
@@ -116,9 +115,7 @@ description  | 提供的网页简短描述,通常是为搜索引擎描述网页�
 
 ```
 
-
 ## 2.3 jsp模板 使用
-
 
 ```html
 
@@ -143,7 +140,6 @@ description  | 提供的网页简短描述,通常是为搜索引擎描述网页�
 
 ```
 
-
 这样就可以显示 `seo` 信息了 
 
 效果
@@ -155,20 +151,20 @@ description  | 提供的网页简短描述,通常是为搜索引擎描述网页�
 
 > 上面的全局配置我晓得了, 但是我的 首页的 `title` 信息不同,我该怎么做呢?
 
-你可以在`@RequestMapping` 方法里面 定制 `seoViewCommand`,示例
+你可以在`@RequestMapping` 方法里面定制 `seoViewCommand`,示例
 
 ![](http://i.imgur.com/pS99gNJ.png)
 
-并将 `SeoviewCommand` 存入到 `model` 或者 `request` 作用域 即可
+并将 `SeoviewCommand` 存入到 `model` 或者 `request` 作用域即可
 
-你可以设置一个或者全部的属性, 如果有属性没有设置值或者 null or empty,会使用配置文件的值
+你可以设置一个或者全部的属性,如果有属性没有设置值或者 null or empty,会使用配置文件的值
 
 PS:不care作用域属性名字,会自动提取类型
 
 
 # 4. 国际化
 
-> 哥 ,我的网站是 国际化网站, 切换不同的语言要显示不同的seo信息,咋整啊?
+> 哥 ,我的网站是 国际化网站,切换不同的语言要显示不同的seo信息,咋整啊?
 
 ## 4.1 首先修改下 xml 配置 
 
@@ -238,7 +234,7 @@ PS:不care作用域属性名字,会自动提取类型
 
 ```
 
-`keyNameSeoTitle` , `keyNameSeoKeywords` ,  `keyNameSeoDescription` 三个属性可以获取 i18n 配置文件里面的值
+`keyNameSeoTitle`,`keyNameSeoKeywords`,`keyNameSeoDescription` 三个属性可以获取 i18n配置文件里面的值
 
 此时 `i18n` 配置信息如下
 
@@ -334,12 +330,11 @@ PS:不care作用域属性名字,会自动提取类型
 
 ```
 
-PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription, null, locale)` 来加载配置文件的, 所以 上面的i18n文件需要被 spring messagesource 进行管理,
+PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription, null, locale)` 来加载配置文件的,所以上面的i18n文件需要被 spring messagesource 进行管理,
 
 比如
 
 ## 4.3 `springmvc-messageSource.xml`
-
 
 ```XML
 	
@@ -381,12 +376,12 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 
 ```
 
-`PathMatchingReloadableResourceBundleMessageSource`  是feilong 自动扫描 i18n文件的组件, 以后会有专门的wiki来描述他
+`PathMatchingReloadableResourceBundleMessageSource` 是feilong自动扫描 i18n文件的组件,以后会有专门的wiki来描述他
 
 
 # 5. 优先级 
 
-`keyNameSeoTitle`,`keyNameSeoKeywords`,`keyNameSeoDescription`,这种读取国际化资源文件的方式 优先级高于 `defaultSeoViewCommand`
+`keyNameSeoTitle`,`keyNameSeoKeywords`,`keyNameSeoDescription`,这种读取国际化资源文件的方式优先级高于 `defaultSeoViewCommand`
 
 # 6.参考
 
