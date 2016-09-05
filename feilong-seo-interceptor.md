@@ -19,12 +19,7 @@ description  | 提供的网页简短描述,通常是为搜索引擎描述网页�
 
 > 所有的页面都是用同样的值, 我该怎么配置呢?
 
-这个简单, 这可以这样
-
-
-首先准备一个配置文件 
-
-## 2.1 `seo.properties`
+## 2.1 首先准备一个配置文件  `seo.properties`
 
 内容如下:
 
@@ -181,49 +176,42 @@ PS:不care 作用域属性名字,会自动提取类型
 
 > 哥 ,我的网站是 国际化网站, 切换不同的语言要显示不同的seo信息,咋整啊?
 
-
-稍安勿躁,这个简单
-
-我们首先修改下 xml 配置 
-
-## 4.1 xml配置
+## 4.1 首先修改下 xml 配置 
 
 ```XML
 
-
-<?xml version="1.0" encoding="UTF-8"?>
-<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:context="http://www.springframework.org/schema/context"
-	xmlns:aop="http://www.springframework.org/schema/aop" xmlns:util="http://www.springframework.org/schema/util" xmlns:p="http://www.springframework.org/schema/p"
-	xmlns:mvc="http://www.springframework.org/schema/mvc"
-	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.2.xsd
-		http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.2.xsd
-		http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-3.2.xsd
-		http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop-3.2.xsd
-		http://www.springframework.org/schema/mvc http://www.springframework.org/schema/mvc/spring-mvc-3.2.xsd
-		">
-
-	<!-- 自定义的拦截器 -->
-	<mvc:interceptors>
-
-		<mvc:interceptor>
-
-			<!-- 排除掉 json请求 -->
-			<mvc:mapping path="/**" />
-			<mvc:exclude-mapping path="/**/*.json" />
-
-			<bean class="com.feilong.spring.web.servlet.interceptor.seo.StandardSeoInterceptor">
-				<!-- seoViewCommand在 作用域里面的名称,默认是 seoViewCommand,不建议修改 -->
-				<property name="seoViewCommandRequestAttributeName" value="seoViewCommand" />
-
-				<property name="keyNameSeoTitle" value="seo.defaultSeoTitle" />
-				<property name="keyNameSeoKeywords" value="seo.defaultSeoKeywords" />
-				<property name="keyNameSeoDescription" value="seo.defaultSeoDescription" />
-
-			</bean>
-		</mvc:interceptor>
-	</mvc:interceptors>
-</beans>
-
+	<?xml version="1.0" encoding="UTF-8"?>
+	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:context="http://www.springframework.org/schema/context"
+		xmlns:aop="http://www.springframework.org/schema/aop" xmlns:util="http://www.springframework.org/schema/util" xmlns:p="http://www.springframework.org/schema/p"
+		xmlns:mvc="http://www.springframework.org/schema/mvc"
+		xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-3.2.xsd
+			http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.2.xsd
+			http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-3.2.xsd
+			http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop-3.2.xsd
+			http://www.springframework.org/schema/mvc http://www.springframework.org/schema/mvc/spring-mvc-3.2.xsd
+			">
+	
+		<!-- 自定义的拦截器 -->
+		<mvc:interceptors>
+	
+			<mvc:interceptor>
+	
+				<!-- 排除掉 json请求 -->
+				<mvc:mapping path="/**" />
+				<mvc:exclude-mapping path="/**/*.json" />
+	
+				<bean class="com.feilong.spring.web.servlet.interceptor.seo.StandardSeoInterceptor">
+					<!-- seoViewCommand在 作用域里面的名称,默认是 seoViewCommand,不建议修改 -->
+					<property name="seoViewCommandRequestAttributeName" value="seoViewCommand" />
+	
+					<property name="keyNameSeoTitle" value="seo.defaultSeoTitle" />
+					<property name="keyNameSeoKeywords" value="seo.defaultSeoKeywords" />
+					<property name="keyNameSeoDescription" value="seo.defaultSeoDescription" />
+	
+				</bean>
+			</mvc:interceptor>
+		</mvc:interceptors>
+	</beans>
 
 ```
 
@@ -412,9 +400,7 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 
 # 5. 优先级 
 
-`keyNameSeoTitle` ,  `keyNameSeoKeywords`, `keyNameSeoDescription` 
-
-这种读取国际化资源文件的方式 优先级 高于 `defaultSeoViewCommand`
+`keyNameSeoTitle`,`keyNameSeoKeywords`,`keyNameSeoDescription`,这种读取国际化资源文件的方式 优先级高于 `defaultSeoViewCommand`
 
 # 6.参考
 
@@ -424,7 +410,3 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 - https://moz.com/beginners-guide-to-seo
 - https://moz.com/blog/10-illustrations-on-search-engines-valuation-of-links
 - http://www.wordstream.com/meta-tags
-
-
-
-
