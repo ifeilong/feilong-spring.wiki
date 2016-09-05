@@ -68,9 +68,7 @@ description  | 提供的网页简短描述,通常是为搜索引擎描述网页�
 
 ## 2.2 其次,配置 spring 拦截器
 
-
 ```XML
-
 	
 	<?xml version="1.0" encoding="UTF-8"?>
 	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:context="http://www.springframework.org/schema/context"
@@ -116,12 +114,10 @@ description  | 提供的网页简短描述,通常是为搜索引擎描述网页�
 		</mvc:interceptors>
 	</beans>
 
-
 ```
 
 
 ## 2.3 jsp模板 使用
-
 
 
 ```html
@@ -161,15 +157,13 @@ description  | 提供的网页简短描述,通常是为搜索引擎描述网页�
 
 你可以在`@RequestMapping` 方法里面 定制 `seoViewCommand`,示例
 
-
 ![](http://i.imgur.com/pS99gNJ.png)
-
 
 并将 `SeoviewCommand` 存入到 `model` 或者 `request` 作用域 即可
 
 你可以设置一个或者全部的属性, 如果有属性没有设置值或者 null or empty,会使用配置文件的值
 
-PS:不care 作用域属性名字,会自动提取类型
+PS:不care作用域属性名字,会自动提取类型
 
 
 # 4. 国际化
@@ -246,11 +240,9 @@ PS:不care 作用域属性名字,会自动提取类型
 
 `keyNameSeoTitle` , `keyNameSeoKeywords` ,  `keyNameSeoDescription` 三个属性可以获取 i18n 配置文件里面的值
 
-
 此时 `i18n` 配置信息如下
 
 ## 4.2 i18N 配置文件
-
 
 `seo_en.properties`
 
@@ -297,10 +289,7 @@ PS:不care 作用域属性名字,会自动提取类型
 
 ```
 
-
 `seo_zh_CN.properties`
-
-
 
 ```properties
 	
@@ -344,7 +333,6 @@ PS:不care 作用域属性名字,会自动提取类型
 	seo.defaultSeoDescription=NBA 官方商城
 
 ```
-
 
 PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription, null, locale)` 来加载配置文件的, 所以 上面的i18n文件需要被 spring messagesource 进行管理,
 
@@ -391,11 +379,9 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 		</bean>
 	</beans>
 
-
 ```
 
 `PathMatchingReloadableResourceBundleMessageSource`  是feilong 自动扫描 i18n文件的组件, 以后会有专门的wiki来描述他
-
 
 
 # 5. 优先级 
@@ -403,7 +389,6 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 `keyNameSeoTitle`,`keyNameSeoKeywords`,`keyNameSeoDescription`,这种读取国际化资源文件的方式 优先级高于 `defaultSeoViewCommand`
 
 # 6.参考
-
 
 - [SEO](http://baike.baidu.com/view/1047.htm) 
 - https://moz.com/learn/seo/meta-description
