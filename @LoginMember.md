@@ -53,7 +53,7 @@
 	</project>
 ```
 
-### 3.2 maven 依赖
+### 3.2 spring mvc 配置
 
 spring mvc 配置  `com.feilong.spring.web.servlet.mvc.method.annotation.LoginMemberHandlerMethodArgumentResolver`
 
