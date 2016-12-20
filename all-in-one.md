@@ -230,7 +230,7 @@
 
 ### 2.4 方案4: 使用 maven-shade-plugin 插件
 
-shiro-all 1.3.2 支持 sources
+`shiro-all 1.3.2` 支持 sources
 ![image](https://cloud.githubusercontent.com/assets/3479472/21288522/54ba2374-c4c0-11e6-8d15-270f6fb54d6b.png)
 
 **并且依赖之后,没有明显的重复依赖** :thumbsup: (This is what i want what i really really want)
@@ -243,9 +243,6 @@ shiro-all 1.3.2 系列使用的[maven-shade-plugin](http://maven.apache.org/plug
 
 #### 2.4.1 feilong-spring-all 配置
 
-参见 https://github.com/venusdrogon/feilong-platform/tree/repository/com/feilong/platform/spring/feilong-spring-all/1.10.0-SNAPSHOT
-
-![image](https://cloud.githubusercontent.com/assets/3479472/21289036/27771478-c4cd-11e6-87a5-9273314d4f95.png)
 
 `feilong-spring-all` `pom.xml` 配置如下 
 
@@ -346,9 +343,19 @@ shiro-all 1.3.2 系列使用的[maven-shade-plugin](http://maven.apache.org/plug
 - [shadeTestJar](http://maven.apache.org/plugins/maven-shade-plugin/shade-mojo.html#shadeTestJar)
 - [createSourcesJar](http://maven.apache.org/plugins/maven-shade-plugin/shade-mojo.html#createSourcesJar) When true, it will attempt to create a sources jar as well
 
-#### 2.4.2 项目依赖情况
+#### 2.4.2 feilong-spring-all deploy之后的情况
+
+参见 https://github.com/venusdrogon/feilong-platform/tree/repository/com/feilong/platform/spring/feilong-spring-all/1.10.0-SNAPSHOT
+
+![image](https://cloud.githubusercontent.com/assets/3479472/21289036/27771478-c4cd-11e6-87a5-9273314d4f95.png)
+
+可以看到 pom.xml ,jar,sources jar,tests jar 一应齐全,棒棒哒 :clap:
+
+#### 2.4.3 feilong-spring-all 被依赖情况
 
 ![](http://i.imgur.com/PlHjeWl.png)
+
+很完美,做到了只依赖`feilong-spring-all`,并且不再依赖 `feilong-spring-all` 自身依赖的jar
 
 搞定,收工~~
 
