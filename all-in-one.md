@@ -1,4 +1,4 @@
-使用Maven打all-in-one的包(带tests 和 resources)(多方案实现对比)
+使用Maven打all-in-one的包(带tests 和 sources)(多方案实现对比)
 =============
 
 ## 1.痛点
