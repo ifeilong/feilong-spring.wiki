@@ -25,7 +25,7 @@
 	
 		....
 		<properties>
-			<version.feilong-platform>1.10.7</version.feilong-platform>
+			<version.feilong-platform>1.11.0</version.feilong-platform>
 			....
 		</properties>
 		
