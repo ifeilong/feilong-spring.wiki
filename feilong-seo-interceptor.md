@@ -211,7 +211,7 @@ seo.defaultSeoKeywords=NBA 官方商城
 seo.defaultSeoDescription=NBA 官方商城
 ```
 
-PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription, null, locale)` 来加载配置文件的,所以上面的i18n文件需要被 spring messagesource 进行管理,
+**PS:** 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription, null, locale)` 来加载配置文件的,所以上面的i18n文件需要被 spring messagesource 进行管理,
 
 比如
 
@@ -257,11 +257,19 @@ PS: 目前程序是使用  `applicationContext.getMessage(keyNameSeoDescription,
 
 `PathMatchingReloadableResourceBundleMessageSource` 是feilong自动扫描 i18n文件的组件,以后将会有专门的wiki来诠释,此处暂按不表.
 
-## 5. 优先级
+## 5. 不同数据源
+
+你可以使用 自定义 SeoViewCommandCustomBuilder
+
+## 6. 优先级
+
+request/model检测的SeoViewCommand  >  自定义的SeoViewCommandCustomBuilder > 默认的
+
+### 6.1 关于默认的优先级 
 
 `keyNameSeoTitle`,`keyNameSeoKeywords`,`keyNameSeoDescription`,这种读取国际化资源文件的方式优先级高于 `defaultSeoViewCommand`
 
-## 6.参考
+## 7.参考
 
 - [SEO](http://baike.baidu.com/view/1047.htm)
 - https://moz.com/learn/seo/meta-description
