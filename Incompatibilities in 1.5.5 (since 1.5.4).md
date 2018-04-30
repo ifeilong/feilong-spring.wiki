@@ -36,7 +36,7 @@
 			<mvc:mapping path="/item/*" />
 			<mvc:mapping path="/product/*/detail.htm" />
 
-			<bean class="com.baozun.store.web.interceptor.StoreItemBrowsingHistoryInterceptor">
+			<bean class="com.feilong.store.web.interceptor.StoreItemBrowsingHistoryInterceptor">
 				<property name="browsingHistoryResolver" ref="browsingHistoryResolver" />
 			</bean>
 		</mvc:interceptor>
@@ -86,7 +86,7 @@
 			<mvc:mapping path="/item/*" />
 			<mvc:mapping path="/product/*/detail.htm" />
 
-			<bean class="com.baozun.store.web.interceptor.StoreItemBrowsingHistoryInterceptor">
+			<bean class="com.feilong.store.web.interceptor.StoreItemBrowsingHistoryInterceptor">
 				<property name="browsingHistoryResolver" ref="browsingHistoryResolver" />
 			</bean>
 		</mvc:interceptor>
