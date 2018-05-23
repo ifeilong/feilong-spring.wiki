@@ -25,7 +25,7 @@
 	
 		....
 		<properties>
-			<version.feilong-spring>1.11.5</version.feilong-spring>
+			<version.feilong-spring>1.12.0</version.feilong-spring>
 			....
 		</properties>
 		
@@ -42,7 +42,7 @@
 			....
 			<dependency>
 				<groupId>com.feilong.platform.spring</groupId>
-				<artifactId>feilong-spring-web</artifactId>
+				<artifactId>feilong-spring-all</artifactId>
 				<version>${version.feilong-spring}</version>
 			</dependency>
 			....
