@@ -25,7 +25,7 @@
 	
 		....
 		<properties>
-			<version.feilong-spring>1.12.10</version.feilong-spring>
+			<version.feilong-spring>1.12.11</version.feilong-spring>
 			....
 		</properties>
 		
