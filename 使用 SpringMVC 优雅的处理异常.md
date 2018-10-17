@@ -4,13 +4,11 @@
 
 小黄:
 
->>>
-不同的 Controller 发生不同的异常, 我想要做不同的动作, 能不能简单配置优雅的实现?
+> 不同的 Controller 发生不同的异常, 我想要做不同的动作, 能不能简单配置优雅的实现?
 
->>>
-比如 `com.feilong.psi.controller.channel.ChannelController`
-如果出现  `com.feilong.psi.exception.SignNotEqualsException` 那么跳转到404 页面
-如果出现  `com.feilong.psi.exception.TradeStatusCanNotPayException` 那么跳转到 首页
+> 比如 `com.feilong.psi.controller.channel.ChannelController`
+> 如果出现  `com.feilong.psi.exception.SignNotEqualsException` 那么跳转到404 页面
+> 如果出现  `com.feilong.psi.exception.TradeStatusCanNotPayException` 那么跳转到 首页
 
 ## 2. 实现
 
@@ -126,8 +124,7 @@ feilong `com.feilong.spring.web.servlet.handler.SimpleMappingHandlerMethodExcept
 
 小李:
 
->>>
-我看到在上面的 xml 中可以直接配置 redirect:/errors/404 就跳转到404 页面,   我现在有个支付通知controller , 如果业务正常处理, 响应支付网关 Continnue 字符串, 如果有异常 我要返回 stop 字符串, 这个 stop 我想在 xml 中配置 该如何实现呢?
+> 我看到在上面的 xml 中可以直接配置 redirect:/errors/404 就跳转到404 页面,   我现在有个支付通知controller , 如果业务正常处理, 响应支付网关 Continnue 字符串, 如果有异常 我要返回 stop 字符串, 这个 stop 我想在 xml 中配置 该如何实现呢?
 
 good question
 
