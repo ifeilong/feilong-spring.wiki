@@ -1,4 +1,4 @@
-原创, baozun wiki 首发 , 你也可以在 iteye 上 以及开源中国社区 查看该文章
+原创, b wiki 首发 , 你也可以在 iteye 上 以及开源中国社区 查看该文章
 
 ## 1. 背景
 
@@ -99,10 +99,10 @@ springmvc-exceptionResolver.xml
 	<import resource="classpath:springmvc/pay/springmvc-pay-notify-exception.xml" />
 
     <!-- exceptionResolver -->
-    <bean id="exceptionResolver" class="com.baozun.exception.ExceptionResolver">
+    <bean id="exceptionResolver" class="com.b.exception.ExceptionResolver">
         <property name="exceptionMappings">
             <props>
-                <prop key="com.baozun.exception.BusinessException">forward:/errors/error</prop>
+                <prop key="com.b.exception.BusinessException">forward:/errors/error</prop>
                 <prop key="java.lang.Throwable">forward:/errors/error</prop>
             </props>
         </property>
@@ -112,7 +112,7 @@ springmvc-exceptionResolver.xml
 
 ```
 
-注意 要保证公司全局的 `com.baozun.exception.ExceptionResolver` 在最下面
+注意 要保证公司全局的 `com.b.exception.ExceptionResolver` 在最下面
 
 
 ## 3. 原理
@@ -223,7 +223,7 @@ springmvc-pay-notify-exception.xml
         </property>
     </bean>
 
-	<bean id="payResultStatusNotPaidExceptionViewNameBuilder" class="com.baozun.store.web.controller.payment.builder.PayResultStatusNotPaidExceptionViewNameBuilder"/>
+	<bean id="payResultStatusNotPaidExceptionViewNameBuilder" class="com.b.store.web.controller.payment.builder.PayResultStatusNotPaidExceptionViewNameBuilder"/>
 
 </beans>
 
