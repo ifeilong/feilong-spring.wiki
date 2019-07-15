@@ -17,7 +17,7 @@
 
 <properties>
 	...
-	<version.feilong-spring>4.0.5</version.feilong-spring>
+	<version.feilong-spring>4.0.6</version.feilong-spring>
 	...
 </properties>
 
@@ -37,17 +37,19 @@
 ### 3.2 step2 spring mvc xml 添加配置
 
 ```XML
-	...
-	<!-- 启动的时候,显示路径 method等 信息 -->
-	<bean id="contextRefreshedHandlerMethodInfoEventListener" class="com.feilong.spring.web.event.ContextRefreshedHandlerMethodInfoEventListener">
-		<property name="annotationAndAnnotationToStringBuilderMap">
-			<map>
-				<entry key="com.feilong.spring.web.servlet.interceptor.clientcache.ClientCache">
-					<bean class="com.feilong.spring.web.servlet.interceptor.clientcache.ClientCacheToStringBuilder" />
-				</entry>
-			</map>
-		</property>
-	</bean>
-	...
+...
+<!-- 启动的时候,显示路径 method等 信息 -->
+<bean id="contextRefreshedHandlerMethodInfoEventListener" class="com.feilong.spring.web.event.ContextRefreshedHandlerMethodInfoEventListener">
+	<property name="annotationAndAnnotationToStringBuilderMap">
+		<map>
+			<entry key="com.feilong.spring.web.servlet.interceptor.clientcache.ClientCache">
+				<bean class="com.feilong.spring.web.servlet.interceptor.clientcache.ClientCacheToStringBuilder" />
+			</entry>
+		</map>
+	</property>
+</bean>
+...
 
 ```
+
+## 4. 输出 cvs 格式文件
