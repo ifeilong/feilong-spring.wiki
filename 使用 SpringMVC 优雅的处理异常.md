@@ -26,7 +26,7 @@ good question, 一看小黄就是个有追求的孩子, let's go~~
 <project>
 	....
 	<properties>
-		<version.feilong-spring>4.2.0</version.feilong-spring>
+		<version.feilong-spring>5.0.0</version.feilong-spring>
 		....
 	</properties>
 
